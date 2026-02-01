@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot</title>
+
+    <style>
+        body {
+          font-family: Arial;
+          background-color: #f2f2f2;
+          padding: 40px;
+        }
+
+        input {
+          padding: 10px;
+          width: 250px;
+        }
+
+        button {
+          padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>AI Chatbot</h2>
+
+    <form method="POST">
+        <input type="text" name="user_input" placeholder="Type your question" required>
+        <button type="submit">Ask</button>
+    </form>
+
+    {% if response %}
+        <p><b>Chatbot:</b> {{ response }}</p>
+    {% endif %}
+</body>
+</html>
